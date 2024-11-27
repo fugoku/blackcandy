@@ -1,4 +1,7 @@
 import { isAndroidApp, isiOSApp } from './helper'
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 class NativeBridge {
   playAlbum (albumId) {
@@ -125,4 +128,4 @@ class NativeBridge {
   }
 }
 
-export default NativeBridge
+export default NativeBridge;
